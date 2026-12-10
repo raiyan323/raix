@@ -1,82 +1,59 @@
-# ============================================================
-# RAIX CONFIGURATION
-# ============================================================
+# Raix — polished compact launcher
+# Empty: search field only. Typing: compact app results.
 
-# ------------------------------------------------------------
-# WINDOW
-# ------------------------------------------------------------
+window_title = "Raix"
+width = 620
+height = 430
 
-width = 760
-height = 520
-
-
-# ------------------------------------------------------------
-# APPEARANCE
-# ------------------------------------------------------------
-
-background = "rgba(20, 20, 28, 0.97)"
-
-text_color = "#eeeeee"
-
-comment_color = "#858591"
-
-selected_color = "rgba(110, 140, 255, 0.22)"
-
-hover_color = "rgba(255, 255, 255, 0.07)"
-
-border_color = "rgba(255, 255, 255, 0.10)"
-
-border_radius = 18
-
+# Floating graphite panel
+background = "rgba(0, 0, 0, 0.90)"
+border_color = "rgba(0, 0, 0, 0.105)"
 border_width = 1
+border_radius = 18
+panel_padding = 14
+panel_spacing = 9
+search_only_height = 50
 
-
-# ------------------------------------------------------------
-# FONT
-# ------------------------------------------------------------
-
-font = "JetBrainsMono Nerd Font"
-
-app_font_size = 15
-
+# Typography
+font = "Inter"
+text_color = "#F2F1F5"
+app_font_size = 14
+app_font_weight = 600
+comment_color = "#92919D"
 comment_font_size = 11
 
-search_font_size = 17
+# Search field
+search_placeholder = "Search apps..."
+show_search_icon = true
+search_icon_color = "#9B98A8"
+search_background = "rgba(255, 255, 255, 0.045)"
+search_border_color = "rgba(255, 255, 255, 0.085)"
+search_border_width = 2
+search_focus_border_color = "rgba(250, 250, 250, 0.1)"
+search_focus_background = "rgba(255, 255, 255, 0.065)"
+search_focus_ring = "rgba(185, 175, 220, 0.10)"
+search_radius = 12
+search_padding_x = 15
+search_padding_y = 10
+search_min_height = 27
+search_font_size = 15
+search_placeholder_color = "#858391"
+search_caret_color = "#F4F0FF"
 
-
-# ------------------------------------------------------------
-# SEARCH
-# ------------------------------------------------------------
-
-search_placeholder = "Search applications..."
-
-
-# ------------------------------------------------------------
-# APPLICATIONS
-# ------------------------------------------------------------
-
-show_icons = true
-
-show_comments = true
-
-icon_size = 42
-
-
-# ------------------------------------------------------------
-# LIST
-# ------------------------------------------------------------
-
-row_radius = 12
-
+# Results
+max_results = 7
+result_row_height = 54
+selected_color = "rgba(250,250, 250, 0.1)"
+hover_color = "rgba(255, 255, 255, 0.055)"
+row_radius = 10
 row_margin = 2
+row_css_padding = 3
+row_padding_x = 9
+row_padding_y = 5
+row_content_spacing = 12
+text_spacing = 2
 
-
-# ------------------------------------------------------------
-# SEARCH APPEARANCE
-# ------------------------------------------------------------
-
-search_background = "rgba(255, 255, 255, 0.07)"
-
-search_border_color = "rgba(255, 255, 255, 0.08)"
-
-search_focus_border_color = "rgba(130, 170, 255, 0.65)"
+# App icons and metadata
+show_icons = true
+show_comments = true
+icon_size = 30
